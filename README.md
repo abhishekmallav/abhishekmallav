@@ -91,7 +91,7 @@
 ## Connect
 
 <p align="center">
-  <a href="https://abhishekmallav.github.io/portfolio/">
+  <a href="https://abhishekmallav.vercel.app">
   <img src="https://shieldcn.dev/badge/Portfolio-E5E4E2.svg?logo=safari&logoColor=000000&valueColor=000000&labelTextColor=000000" height="28" alt="Portfolio" />
   </a>
   <a href="mailto:abhimallav1439@gmail.com">
